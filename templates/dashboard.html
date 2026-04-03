@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<div class="avatar"></div>
+<p>MENU</p>
+<a class="active">DADOS</a>
+<a href="/tabela">TABELA</a>
+<a>USUÁRIOS</a>
+</div>
+
+<div class="main">
+
+<div class="top">
+<h1>DASHBOARD</h1>
+<input placeholder="Pesquisar" class="search">
+</div>
+
+<select class="filtro">
+<option>CATEGORIA</option>
+</select>
+
+<div class="dashboard-grid">
+
+<div class="card">
+<h3>Desperdício por mês</h3>
+<canvas id="grafico"></canvas>
+</div>
+
+<div class="card">
+<h3>Distribuição</h3>
+<canvas id="pizza"></canvas>
+
+<div class="legenda">
+<span style="color:red">■ CARNES</span>
+<span style="color:blue">■ BEBIDAS</span>
+<span style="color:pink">■ FRUTAS</span>
+<span style="color:green">■ LEGUMES</span>
+<span style="color:orange">■ TRIGO</span>
+<span style="color:yellow">■ GRÃOS</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+new Chart(document.getElementById('grafico'), {
+ type: 'bar',
+ data: {
+  labels: ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'],
+  datasets: [{
+    data: [70,40,10,85,50,30,65,90,30,70,60,75],
+    backgroundColor: '#ff4d4d'
+  }]
+ }
+});
+
+new Chart(document.getElementById('pizza'), {
+ type: 'pie',
+ data: {
+  labels: ['Carnes','Bebidas','Frutas','Legumes'],
+  datasets: [{
+    data: [25,25,25,25]
+  }]
+ }
+});
+</script>
+
+</body>
+</html>

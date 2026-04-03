@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  margin:0;
+  font-family:'Inter', sans-serif;
+  background:#ECECEC;
+}
+
+/* LOGIN */
+.login-body {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.login-container {
+  background:#D9D9D9;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  width:350px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color:#9C27B0;
+  font-weight:700;
+}
+
+.login-container input {
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border-radius:20px;
+  border:none;
+}
+
+.btn {
+  background:linear-gradient(90deg,#9C27B0,#E040FB);
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:25px;
+  width:100%;
+  cursor:pointer;
+}
+
+.erro { color:red; }
+
+/* SIDEBAR */
+.sidebar {
+  width:220px;
+  height:100vh;
+  background:#2A0035;
+  color:white;
+  position:fixed;
+  padding:25px;
+}
+
+.sidebar a {
+  display:block;
+  margin:12px 0;
+  color:white;
+  text-decoration:none;
+  padding:10px;
+  border-radius:10px;
+}
+
+.sidebar .active {
+  background:linear-gradient(90deg,#9C27B0,#E040FB);
+}
+
+.avatar {
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:white;
+}
+
+/* MAIN */
+.main {
+  margin-left:240px;
+  padding:30px;
+}
+
+.top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.search {
+  padding:12px 20px;
+  border-radius:25px;
+  border:none;
+}
+
+.filtro {
+  margin:20px 0;
+  padding:12px;
+  border-radius:20px;
+  border:none;
+}
+
+/* GRID */
+.dashboard-grid {
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:20px;
+}
+
+.card {
+  background:white;
+  border-radius:20px;
+  padding:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* TABELA */
+table {
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:15px;
+}
+
+th {
+  background:linear-gradient(90deg,#9C27B0,#E040FB);
+  color:white;
+  padding:15px;
+}
+
+td {
+  padding:12px;
+  text-align:center;
+}
+
+tr:nth-child(even) {
+  background:#F5F5F5;
+}

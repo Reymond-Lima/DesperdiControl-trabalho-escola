@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<p>MENU</p>
+<a href="/dashboard">DADOS</a>
+<a class="active">TABELA</a>
+<a>USUÁRIOS</a>
+</div>
+
+<div class="main">
+
+<div class="top">
+<select><option>PERÍODO</option></select>
+<select><option>CATEGORIA</option></select>
+</div>
+
+<form action="/add" method="POST">
+<input name="produto" placeholder="Produto">
+<input name="nome" placeholder="Nome">
+<input name="qtd" placeholder="Qtd">
+<input name="economizado" placeholder="Qtd economizada">
+<input name="desperdicio" placeholder="Qtd desperdício">
+<button class="btn">Adicionar</button>
+</form>
+
+<table>
+
+<tr>
+<th>CÓD</th>
+<th>PRODUTO</th>
+<th>NOME</th>
+<th>QTD</th>
+<th>QTD ECONOMIZADA</th>
+<th>QTD DESPERDÍCIO</th>
+</tr>
+
+{% for d in dados %}
+<tr>
+<td>{{d.codigo}}</td>
+<td>{{d.produto}}</td>
+<td>{{d.nome}}</td>
+<td>{{d.qtd}}</td>
+<td>{{d.economizado}}</td>
+<td>{{d.desperdicio}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>
