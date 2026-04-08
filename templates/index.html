@@ -1,32 +1,35 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-<link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
+
 <body class="login-body">
 
-<div class="login-container">
-<h1 class="logo">DESPERDICONTROL</h1>
-<h2>LOGIN / CADASTRO</h2>
+    <div class="login-container">
+        <h1 class="logo">DESPERDICONTROL</h1>
+        <h2>LOGAR</h2>
 
-<form method="POST">
-<input type="email" name="email" placeholder="EMAIL">
-<input type="password" name="senha" placeholder="SENHA">
-<button class="btn">ENTRAR</button>
-</form>
+        <form method="POST">
+            <input type="email" name="email" placeholder="EMAIL">
+            <input type="password" name="senha" placeholder="SENHA">
+            <button class="btn">ENTRAR</button>
+        </form>
+        <h2>CADASTRAR</h2>
+        <form action="/cadastro" method="POST">
+            <input name="nome" placeholder="USUÁRIO">
+            <input name="email" placeholder="EMAIL">
+            <input name="senha" placeholder="SENHA">
+            <button class="btn">FINALIZAR CADASTRO</button>
+        </form>
 
-<form action="/cadastro" method="POST">
-<input name="nome" placeholder="USUÁRIO">
-<input name="email" placeholder="EMAIL">
-<input name="senha" placeholder="SENHA">
-<button class="btn">CADASTRAR</button>
-</form>
+        {% if erro %}
+        <p class="erro">{{erro}}</p>
+        {% endif %}
 
-{% if erro %}
-<p class="erro">{{erro}}</p>
-{% endif %}
-
-</div>
+    </div>
 
 </body>
+
 </html>
